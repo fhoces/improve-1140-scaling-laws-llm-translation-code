@@ -1,0 +1,21 @@
+status	check	ours	target
+PASSED	build: N against independent code	1392	1392
+PASSED	build: col (1) slope against independent code	0.1646445293	0.1646445293
+PASSED	build: col (2) slope against independent code	0.1617324075	0.1617324075
+PASSED	build: main percent against independent code	23.84961997	23.84961997
+PASSED	build: N is 1,500 genuine rows less 108 control	1392	1392
+PASSED	build: exact made-up file returns the planted slope	0.1249999997	0.125
+PASSED	printed: TeX Figure 4 has 12 x values	12	12
+PASSED	printed: mean of the 12 x values lies in the range implied by 1.18 = -3.5670 + 0.1921 x mean	24.6957	24.685 to 24.737
+PASSED	printed: 0.19 / 1.18 rounds to the printed 16.1	16.1	16.1
+PASSED	planted: control rows kept is caught	6 checks failed	at least 1
+		caught by: control rows kept: N against independent code; control rows kept: col (1) slope against independent code; control rows kept: col (2) slope against independent code; control rows kept: main percent against independent code; control rows kept: N is 1,500 genuine rows less 108 control; control rows kept: exact made-up file returns the planted slope
+PASSED	planted: wrong merge key is caught	4 checks failed	at least 1
+		caught by: wrong merge key: col (1) slope against independent code; wrong merge key: col (2) slope against independent code; wrong merge key: main percent against independent code; wrong merge key: exact made-up file returns the planted slope
+PASSED	planted: ratio of arm totals is caught	3 checks failed	at least 1
+		caught by: ratio of arm totals: col (1) slope against independent code; ratio of arm totals: col (2) slope against independent code; ratio of arm totals: main percent against independent code
+PASSED	planted: baseline drop skipped is caught	6 checks failed	at least 1
+		caught by: baseline drop skipped: N against independent code; baseline drop skipped: col (1) slope against independent code; baseline drop skipped: col (2) slope against independent code; baseline drop skipped: main percent against independent code; baseline drop skipped: N is 1,500 genuine rows less 108 control; baseline drop skipped: exact made-up file returns the planted slope
+PASSED	planted: flat share whatever the grade is caught	3 checks failed	at least 1
+		caught by: flat share whatever the grade: col (1) slope against independent code; flat share whatever the grade: col (2) slope against independent code; flat share whatever the grade: main percent against independent code
+PASSED	switch: Epoch AI log10 compute of 4 named models against the TeX x values (largest gap)	0.0003	below 0.004

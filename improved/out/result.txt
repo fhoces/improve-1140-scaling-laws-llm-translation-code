@@ -1,0 +1,8 @@
+Data: MADE-UP FILES (not the authors' data)
+Compute source: tex_figure_x
+Participants: 320 with a baseline, 300 kept
+Rows in the regression (treated, genuine tasks): 1392
+Table 5 col (1): slope 0.1646 (s.e. 0.0418), constant -3.3735
+Table 5 col (2): slope 0.1617 (s.e. 0.0417)
+Mean earnings per minute: 0.6903
+Main number: 23.85 percent more earnings per minute per tenfold compute

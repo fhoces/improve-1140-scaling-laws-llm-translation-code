@@ -1,0 +1,9 @@
+__pycache__/
+*.pdf
+*.zip
+*.gz
+*.tex
+.DS_Store
+improved/inputs/*
+!improved/inputs/SOURCES.tsv
+improved/out/fake_data/

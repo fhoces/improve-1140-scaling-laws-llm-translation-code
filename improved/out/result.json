@@ -1,0 +1,17 @@
+{
+ "N": 1392,
+ "b1": 0.1646445293091365,
+ "b2": 0.16173240745961742,
+ "compute_source": "tex_figure_x",
+ "const1": -3.373544548559999,
+ "data": "MADE-UP FILES (not the authors' data)",
+ "mean_epm": 0.6903444564315486,
+ "mean_logc": 24.68280617670038,
+ "participants_kept": 300,
+ "participants_recruited": 320,
+ "pct_per_10x": 23.849619965111128,
+ "rows_genuine_kept": 1500,
+ "rows_regression": 1392,
+ "se1": 0.04176897644168215,
+ "se2": 0.041671223826700354
+}

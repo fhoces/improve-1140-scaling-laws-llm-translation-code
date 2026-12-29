@@ -1,0 +1,15 @@
+switch	value	alternative	place in the paper	effect
+COMPUTE_SOURCE	tex_figure_x (x coordinates of the Figure 4 scatter in the authors' TeX source)	epoch (Epoch AI Notable AI models table, by model names we supply)	Section 4 names one model (Claude-3.5 Sonnet); no compute value is printed	the regressor itself
+13 models, 12 values	two arms share one value in the made-up files	unknown in the real data	Abstract (13 LLMs); Figures 2 to 4 plot 12 points	made-up files only
+FLAT_DIVISOR	6 (the 10 dollars cover all six tasks)	5	Section 3.4	level of earnings per minute and so the percent
+SATISFACTORY_GRADE	2 (flat share only for a satisfactory task)	none	Section 3.4	earnings of low-grade tasks
+BONUS / BONUS_GRADE	2 dollars at mean grade 6 or higher	none	Section 2 and 3.4	stated in the paper
+earnings per minute	earnings of the task over its minutes, one row per task	ratio of totals	Section 3.4; Table 5 N 1,392 task rows	slope and mean
+MISSING_GRADE_RULE	flat_no_bonus (row kept)	drop	Table 4 N 1,391 against Table 5 N 1,392	one row
+sample	treated rows, genuine tasks 1 to 5	none	Tables 3 and 5 N 1,392; Section 2	which rows
+BASELINE_MIN_GRADE	2	any other threshold	Section 2 ("sufficiently high quality", threshold unprinted)	which participants
+SE_TYPE	ols	cluster by participant	tables: "Standard errors in parentheses"	standard errors only
+mean for the percent	mean over the regression sample	mean over all 1,500 rows	Section 3.4 (1.18); consistent with Table 5 col (1) and the TeX x values	denominator of the percent
+BASE_LANGUAGE / BASE_TASK	Spanish / Task 1	other bases	Table 5 col (2)	col (2) constants only
+assignment of models	per task (made-up files)	per participant	Section 2 (practice task before each genuine task); 108 control rows	made-up files only
+FLAT_RULE	per_task (a sixth of the 10 dollars for each satisfactory task)	all_or_nothing (the sixth on each task only when all six tasks of the participant are satisfactory)	Section 3.4 (the flat $10 is tied to all six tasks being satisfactory); Section 2 (every participant who completed the survey was paid $10); Section 2 ($2 bonus, up to $12) and Section 3.5 (baseline paid "the same fixed and bonus payments") support six shares	level of earnings per minute and so the percent (made-up files: 23.85 against 23.41)
