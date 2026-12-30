@@ -5,14 +5,14 @@
 | Study | Scaling Laws for Economic Productivity: Experimental Evidence in LLM-Assisted Translation |
 | Authors | Ali Merali, 2024 |
 | Version used | arXiv preprint 2409.02391, version 2 of 7 December 2024, https://arxiv.org/abs/2409.02391 |
-| Census score before | 3 of 7: method described with no materials; the experiment data are not published and the training compute of the 13 models is not printed |
-| Census score after | 4 of 7: code written from the paper for the main number, tested on made-up files; mark "our code, never run on the authors' data" |
+| Census score before | 2 of 6: method described with no materials; the experiment data are not published and the training compute of the 13 models is not printed |
+| Census score after | 3 of 6: code written from the paper for the main number, tested on made-up files; mark "our code, never run on the authors' data" |
 | Date | 28 December 2026 |
 | Done by | Claude Opus 5.5, under the census project's improvement protocol |
 | Cost | 4.18 dollars at API list prices: 2.05 for the searches, the code and its checks and 2.13 for the second check and this repository |
 
 ## 1. Summary
-The authors published no code and no data for the experiment, so the main number (earnings per minute rise about 16 percent for each tenfold increase in model training compute, Table 5) could not be run. This repository adds code, written from the paper, that goes from task-level records of the experiment to the slope of Table 5 and the percent, with every open choice as a named switch. The code was tested only on made-up files that look like the experiment: it has never been run on the authors' data, and the score of 4 says exactly that.
+The authors published no code and no data for the experiment, so the main number (earnings per minute rise about 16 percent for each tenfold increase in model training compute, Table 5) could not be run. This repository adds code, written from the paper, that goes from task-level records of the experiment to the slope of Table 5 and the percent, with every open choice as a named switch. The code was tested only on made-up files that look like the experiment: it has never been run on the authors' data, and the score of 3 says exactly that.
 
 ## 2. What the authors published
 The paper (arXiv, versions 1 and 2) and its TeX source. The trial registry entry (AEA RCT Registry, AEARCTR-0013743) says "Is public data available? No" and lists no program files; it was last updated on 18 July 2024. Searched again on 28 December 2026: the arXiv page (still version 2, no journal version, no link to materials), the registry page (unchanged), GitHub repository search (two queries, nothing), a DataCite search by title (nothing), and two possible author pages (one refused the request, one redirected to a sign-in). Earlier searches by the census project (12 and 18 December 2026) of Zenodo, Harvard Dataverse, OSF and Hugging Face found nothing; openICPSR could not be searched.
